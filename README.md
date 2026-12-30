@@ -1,6 +1,6 @@
 # Tattoo as Art
 
-Site institucional do Tattoo as Art, feito com Laravel, Blade, Vite e Tailwind CSS.
+Projeto de portfólio de um site para estúdio de tatuagem fictício, feito com Laravel, Blade, Vite e Tailwind CSS.
 
 ## Requisitos
 
@@ -39,4 +39,12 @@ Em outro terminal, inicie o Vite:
 npm run dev
 ```
 
-Abra o endereço informado pelo servidor Laravel. O formulário de agendamento prepara a mensagem e abre uma conversa no WhatsApp do estúdio.
+Abra o endereço informado pelo servidor Laravel. A seção de pedido é uma demonstração local: use apenas dados fictícios. O JavaScript valida os campos e exibe um resumo na própria página, sem abrir WhatsApp, enviar informações, armazenar pedidos ou efetuar agendamentos. Não há endereço real nem mapa de um estúdio associado ao projeto.
+
+## Testes do formulário
+
+```bash
+npm test
+```
+
+Os testes usam o executor nativo do Node.js e verificam a geração do resumo e a rejeição de campos vazios.

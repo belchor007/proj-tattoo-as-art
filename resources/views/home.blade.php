@@ -6,7 +6,7 @@
 <header class="site-header">
     <div class="header-inner">
         <a class="brand" href="#inicio" aria-label="Tattoo as Art — início">
-            <span class="brand-mark" aria-hidden="true">S</span>
+            <span class="brand-mark" aria-hidden="true">T</span>
             <span>TATTOO <small>AS ART</small></span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
@@ -16,8 +16,8 @@
         <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
             <a href="#sobre">O estúdio</a>
             <a href="#trabalhos">Trabalhos</a>
-            <a href="#localizacao">Localização</a>
-            <a class="nav-cta" href="#agendamento">Agendar sessão <span aria-hidden="true">↗</span></a>
+            <a href="#demonstracao">Demonstração</a>
+            <a class="nav-cta" href="#agendamento">Simular pedido <span aria-hidden="true">↗</span></a>
         </nav>
     </div>
 </header>
@@ -29,11 +29,11 @@
         </div>
         <div class="hero-shade"></div>
         <div class="hero-content">
-            <p class="eyebrow"><span></span> TATUAGEM AUTORAL · ATENDIMENTO PERSONALIZADO</p>
+            <p class="eyebrow"><span></span> TATUAGEM AUTORAL · PROJETO DE PORTFÓLIO</p>
             <h1>Arte que conta<br><em>a sua história.</em></h1>
             <p class="hero-copy">Ideias, referências e histórias transformadas em tatuagens feitas para acompanhar você.</p>
             <div class="hero-actions">
-                <a class="button button-light" href="#agendamento">Vamos criar sua tattoo <span aria-hidden="true">↗</span></a>
+                <a class="button button-light" href="#agendamento">Experimente o formulário <span aria-hidden="true">↗</span></a>
                 <a class="text-link" href="#trabalhos">Conheça os trabalhos <span aria-hidden="true">↓</span></a>
             </div>
         </div>
@@ -105,63 +105,75 @@
         <div class="gallery-cta"><p>Tem uma ideia em mente?</p><a class="text-link text-link-dark" href="#agendamento">Vamos conversar <span aria-hidden="true">↗</span></a></div>
     </section>
 
-    <section class="location section-pad" id="localizacao">
+    <section class="location section-pad" id="demonstracao">
         <div class="location-copy">
-            <div class="section-kicker section-kicker-light"><span>04</span><span class="rule"></span><span>Visite o estúdio</span></div>
-            <p class="eyebrow">O PRÓXIMO PASSO COMEÇA COM UMA CONVERSA</p>
+            <div class="section-kicker section-kicker-light"><span>04</span><span class="rule"></span><span>Demonstração</span></div>
+            <p class="eyebrow">EXPERIMENTE A SOLICITAÇÃO</p>
             <h2>Seu projeto<br><em>começa aqui.</em></h2>
-            <p>Entre em contato para conversar sobre sua ideia e combinar os detalhes da sessão.</p>
-            <a class="button button-light" href="https://www.openstreetmap.org/?mlat=-15.869&mlon=-48.020#map=16/-15.869/-48.020" target="_blank" rel="noopener noreferrer">Abrir mapa <span aria-hidden="true">↗</span></a>
+            <p>Este site é uma demonstração de portfólio, não um estúdio em atendimento. Experimente o formulário com dados fictícios, sem realizar um agendamento real.</p>
+            <a class="button button-light" href="#agendamento">Simular pedido <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="map-frame">
-            <iframe title="Mapa da região do Tattoo as Art" src="https://www.openstreetmap.org/export/embed.html?bbox=-48.03%2C-15.879%2C-48.01%2C-15.859&amp;layer=mapnik&amp;marker=-15.869%2C-48.020" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
+        <ol class="demo-steps" aria-label="Etapas da demonstração">
+            <li><span>01</span><div><strong>Escolha o estilo</strong><p>Imagine o local e o tamanho da sua tatuagem.</p></div></li>
+            <li><span>02</span><div><strong>Descreva a ideia</strong><p>Use referências e informações fictícias.</p></div></li>
+            <li><span>03</span><div><strong>Veja o resumo</strong><p>Confira o pedido simulado, sem enviar mensagem.</p></div></li>
+        </ol>
     </section>
 
     <section class="booking section-pad" id="agendamento">
         <div class="booking-heading">
             <p class="eyebrow eyebrow-dark">SEU PRÓXIMO CAPÍTULO</p>
             <h2>Conte a sua <em>ideia.</em></h2>
-            <p>Preencha os detalhes e continue a conversa pelo WhatsApp.</p>
+            <p>Preencha os detalhes fictícios para ver uma prévia do pedido. Nenhuma mensagem será enviada e nenhum atendimento será agendado.</p>
         </div>
         <form class="booking-form" id="booking-form">
-            <div class="form-grid">
-                <div class="field">
-                    <label for="nome">Seu nome</label>
-                    <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required>
+            <fieldset class="booking-fields" disabled>
+                <legend class="sr-only">Dados fictícios do pedido</legend>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="nome">Nome fictício</label>
+                        <input id="nome" name="nome" type="text" autocomplete="off" placeholder="Ex.: Pessoa Exemplo" maxlength="80" required>
+                    </div>
+                    <div class="field">
+                        <label for="estilo">Estilo desejado</label>
+                        <select id="estilo" name="estilo" required>
+                            <option value="" selected disabled>Selecione uma opção</option>
+                            <option>Fine line</option><option>Blackwork</option><option>Geométrica</option><option>Outro</option><option>Ainda não sei</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="local-corpo">Local do corpo</label>
+                        <select id="local-corpo" name="local" required>
+                            <option value="" selected disabled>Selecione uma opção</option>
+                            <option>Braço</option><option>Perna</option><option>Peito</option><option>Costas</option><option>Outro</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="tamanho">Tamanho aproximado</label>
+                        <select id="tamanho" name="tamanho" required>
+                            <option value="" selected disabled>Selecione uma opção</option>
+                            <option>Pequena</option><option>Média</option><option>Grande</option><option>Ainda não sei</option>
+                        </select>
+                    </div>
+                    <div class="field field-wide">
+                        <label for="ideia">Fale um pouco sobre sua ideia</label>
+                        <textarea id="ideia" name="ideia" rows="4" placeholder="Ex.: desenho geométrico com linhas finas" maxlength="500" required></textarea>
+                    </div>
                 </div>
-                <div class="field">
-                    <label for="telefone">Seu telefone</label>
-                    <input id="telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required>
-                </div>
-                <div class="field">
-                    <label for="local-corpo">Local do corpo</label>
-                    <select id="local-corpo" name="local" required>
-                        <option value="" selected disabled>Selecione uma opção</option>
-                        <option>Braço</option><option>Perna</option><option>Peito</option><option>Costas</option><option>Outro</option>
-                    </select>
-                </div>
-                <div class="field">
-                    <label for="tamanho">Tamanho aproximado</label>
-                    <select id="tamanho" name="tamanho" required>
-                        <option value="" selected disabled>Selecione uma opção</option>
-                        <option>Pequena</option><option>Média</option><option>Grande</option><option>Ainda não sei</option>
-                    </select>
-                </div>
-                <div class="field field-wide">
-                    <label for="ideia">Fale um pouco sobre sua ideia</label>
-                    <textarea id="ideia" name="ideia" rows="4" placeholder="Referências, estilo ou o significado por trás dela..." required></textarea>
-                </div>
-            </div>
-            <button class="button button-dark" type="submit">Continuar pelo WhatsApp <span aria-hidden="true">↗</span></button>
-            <p class="form-note" id="form-status" role="status" aria-live="polite">Seus dados serão usados apenas para iniciar esta conversa.</p>
+                <button class="button button-dark" type="submit">Simular pedido <span aria-hidden="true">↗</span></button>
+            </fieldset>
+            <p class="form-note" id="form-status" role="status" aria-live="polite">Ative o JavaScript para usar a demonstração. Nenhum pedido será enviado.</p>
+            <section class="booking-preview" id="booking-preview" aria-labelledby="booking-preview-title" hidden>
+                <h3 id="booking-preview-title">Resumo do pedido simulado</h3>
+                <pre id="booking-preview-text"></pre>
+            </section>
         </form>
     </section>
 </main>
 
 <footer class="site-footer">
-    <a class="brand brand-footer" href="#inicio"><span class="brand-mark" aria-hidden="true">S</span><span>TATTOO <small>AS ART</small></span></a>
-    <p>Arte que conta a sua história.</p>
+    <a class="brand brand-footer" href="#inicio"><span class="brand-mark" aria-hidden="true">T</span><span>TATTOO <small>AS ART</small></span></a>
+    <p>Projeto demonstrativo de portfólio. Sem atendimento real.</p>
     <a class="footer-top" href="#inicio">Voltar ao topo ↑</a>
     <small class="copyright">© {{ date('Y') }} Tattoo as Art</small>
 </footer>

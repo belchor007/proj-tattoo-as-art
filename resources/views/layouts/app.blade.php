@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#151515">
-    <meta name="description" content="Tattoo as Art — tatuagens autorais, atendimento personalizado e agendamento direto pelo WhatsApp.">
+    <meta name="description" content="Tattoo as Art — projeto de portfólio de um estúdio fictício, com simulação de pedido sem envio real.">
     <title>@yield('title', 'Tattoo as Art | Arte na pele')</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
