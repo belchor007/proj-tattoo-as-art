@@ -1,42 +1,37 @@
 # Tattoo as Art
 
-Site institucional do Tattoo as Art, feito com Laravel, Blade, Vite e Tailwind CSS.
+Site institucional para apresentar o trabalho de um estúdio de tatuagem e facilitar o primeiro contato com pessoas interessadas em uma sessão. O projeto reúne a apresentação do estúdio, registros de trabalhos, informações sobre o processo e um formulário que prepara uma conversa pelo WhatsApp.
 
-## Requisitos
+## O que foi desenvolvido
 
-- PHP 8.2 ou superior
-- Composer
-- Node.js e npm
-- SQLite ou outro banco configurado no arquivo `.env`
+- **Página inicial** com identidade visual, imagem de destaque e acesso às principais seções.
+- **Apresentação do estúdio** com uma descrição do atendimento e das etapas do processo.
+- **Galeria** com imagens de trabalhos e legendas.
+- **Localização** com um mapa incorporado do OpenStreetMap e um link para ampliá-lo.
+- **Formulário de agendamento** com nome, telefone, local do corpo, tamanho aproximado e descrição da ideia.
+- **Navegação responsiva** com menu para telas menores, rótulos dos campos e indicação de estado para tecnologias assistivas.
 
-## Instalação
+## Como funciona o contato
 
-```bash
-composer install
-cp .env.example .env
-php artisan key:generate
-```
+Ao preencher os campos obrigatórios e continuar, o navegador prepara uma mensagem com os dados informados e abre o WhatsApp. A pessoa pode revisar e enviar a mensagem no próprio aplicativo. O formulário não grava solicitações no banco de dados e não confirma uma sessão automaticamente.
 
-Configure o banco no `.env`. Para usar SQLite, crie o arquivo `database/database.sqlite` e defina `DB_CONNECTION=sqlite`. Em seguida, execute:
+O destino do WhatsApp está definido em `resources/js/app.js`. O número e a localização exibida no mapa devem ser revisados para cada estúdio antes da publicação.
 
-```bash
-php artisan migrate
-npm ci
-npm run build
-```
+## Tecnologias
 
-## Desenvolvimento
+- **Laravel e PHP** organizam a aplicação e a rota da página inicial.
+- **Blade** compõe o layout e o conteúdo da página.
+- **CSS** define a identidade visual e a adaptação a diferentes telas.
+- **JavaScript** controla o menu e prepara a mensagem do formulário.
+- **Vite** reúne os arquivos de estilo e JavaScript para o navegador.
 
-Em um terminal, inicie o Laravel:
+## Organização do projeto
 
-```bash
-php artisan serve
-```
-
-Em outro terminal, inicie o Vite:
-
-```bash
-npm run dev
-```
-
-Abra o endereço informado pelo servidor Laravel. O formulário de agendamento prepara a mensagem e abre uma conversa no WhatsApp do estúdio.
+| Caminho | Responsabilidade |
+| --- | --- |
+| `routes/web.php` | Rota da página inicial |
+| `resources/views/home.blade.php` | Seções e formulário |
+| `resources/views/layouts/app.blade.php` | Estrutura compartilhada da página |
+| `resources/css/app.css` | Estilos e adaptação para diferentes telas |
+| `resources/js/app.js` | Menu e integração com WhatsApp |
+| `public/images/` | Imagens e vídeo apresentados no site |
