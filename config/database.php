@@ -3,7 +3,7 @@
 use Illuminate\Support\Str;
 
 $mysqlSslCaAttribute = extension_loaded('pdo_mysql')
-    ? (PHP_VERSION_ID >= 80400 ? \\Pdo\\Mysql::ATTR_SSL_CA : \\PDO::MYSQL_ATTR_SSL_CA)
+    ? (PHP_VERSION_ID >= 80400 ? \Pdo\Mysql::ATTR_SSL_CA : \PDO::MYSQL_ATTR_SSL_CA)
     : null;
 
 return [
