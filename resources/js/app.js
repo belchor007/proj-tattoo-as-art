@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const data = new FormData(form);
             const message = [
-                'Olá, Scott! Gostaria de conversar sobre uma tatuagem.',
+                'Olá! Gostaria de conversar sobre uma tatuagem.',
                 '',
                 `Nome: ${data.get('nome').trim()}`,
                 `Telefone: ${data.get('telefone').trim()}`,
